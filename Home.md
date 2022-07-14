@@ -4,7 +4,7 @@ LearnDS will be a game that will teach middle school and high school students ab
 Game Specification: 
 Each Game will showcase a data structure. The game will be designed in a way that will teach the player about the chosen data structure through our interactive environment. The game will give a description of the data structure and provide real world examples on how the data structure is thought of. 
 #  
-# Game 2 (Stacks)
+# Game 1 (Stacks)
 ## Concept( Game 1: Queue)
 This game will be based on the Queue data structure. The game will first give an instructional description on how Queues work. The game will show them that a Queue is a sequence of work objects that are waiting to be processed similar to order tickets in a restaurant. The player will be a chef in a restaurant who is receiving tickets from its customers. The player (chef) will then have to process the orders as they come in. The order tickets will also display food items in a Queue based on the ingredients that they need to add to the dish in order to complete the ticket. 
 Story:
